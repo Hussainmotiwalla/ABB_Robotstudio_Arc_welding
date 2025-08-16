@@ -1,0 +1,280 @@
+14:02:26 ====================  NEW LOG ====================
+14:02:26 Task: tAwSys_1 MechTask: T_ROB1 TaskId: 1
+14:02:26 Found ARC1 WelderType: Simulated Welder EquipmentClass: awEquipSTD
+14:02:26   Path: RELEASE:/options/arc/WeldEquip/Code/
+14:02:26 B Did not find ARC2
+14:02:26 B Did not find ARC3
+14:02:26 Arc Systems found via key: 1
+14:02:26 Arc Systems found via Config: 1
+14:02:26 Global number of Arc Systems: 1
+14:02:26 ConfErrorHandler: ARC_ERR_HNDL default
+14:02:26   GetCfgDataBool: RepairEnabled = FALSE
+14:02:26   GetCfgDataBool: Enabled = TRUE
+14:02:26   GetCfgDataNum: DefAction = 0
+14:02:26   GetCfgDataNum: DefResumeType = 0
+14:02:26   GetCfgDataNum: MoveOutDist = 10
+14:02:26   GetCfgDataNum: PathRecSpeed = 800
+14:02:26   GetCfgDataNum: PathToolOffs = 10
+14:02:26   Result: TRUE
+14:02:26 ConfRecovMenu: ARC_RECOVERY_MENU default
+14:02:26   GetCfgDataBool: HideResumeAtErr = FALSE
+14:02:26   GetCfgDataBool: HideSkipFwd = FALSE
+14:02:26   GetCfgDataBool: HideSkipSeam = FALSE
+14:02:26   GetCfgDataBool: HideSkipPart = FALSE
+14:02:26   GetCfgDataBool: HideAbort = TRUE
+14:02:27   Result: TRUE
+14:02:27 Retries on user level(SYS_MISC):
+14:02:27   GetCfgDataNum: Value = 50
+14:02:27   Error handler configured for ARC1
+14:02:28 Loaded: RELEASE:/options/arc/WeldEquip/Code/awEquipSTD.mod
+14:02:28 T_ROB1:pInitArcProc:nActWeldSys:ARC1
+14:02:28   GetCfgDataBool: ind_rob_prop_on = FALSE
+14:02:28 T_ROB1:pSetupSys:-->System Parameters
+14:02:28   GetCfgDataStr: use_arc_sys_prop = ARC1
+14:02:28   GetCfgDataStr: use_arc_err_hndl = default
+14:02:28   GetCfgDataStr: units = SI_UNITS
+14:02:28   GetCfgDataStr: use_arc_ui_masking = default
+14:02:28   GetCfgDataBool: restart_on = FALSE
+14:02:28   GetCfgDataNum: restart_dist = 0
+14:02:28   GetCfgDataNum: no_of_retries = 0
+14:02:28   GetCfgDataBool: scrape_on = FALSE
+14:02:28   GetCfgDataBool: scrape_opt_on = FALSE
+14:02:28   GetCfgDataNum: scrape_width = 5
+14:02:28   GetCfgDataNum: scrape_dir = 0
+14:02:28   GetCfgDataNum: scrape_cy_time = 0.5
+14:02:28   GetCfgDataBool: ign_mov_delay_on = FALSE
+14:02:28   GetCfgDataNum: MotionTimeout = 1
+14:02:28   GetCfgDataBool: weavesync_on = FALSE
+14:02:28   GetCfgDataNum: StopMode = 0
+14:02:28   Smooth Stop On Path
+14:02:28 T_ROB1:pSetupSysMMSync-->System Parameters
+14:02:28   GetCfgDataStr: use_arc_sys_prop = ARC1
+14:02:28   GetCfgDataNum: restart_dist = 0
+14:02:28   GetCfgDataNum: no_of_retries = 0
+14:02:28   GetCfgDataBool: scrape_on = FALSE
+14:02:28   GetCfgDataBool: scrape_opt_on = FALSE
+14:02:28   GetCfgDataNum: scrape_width = 5
+14:02:28   GetCfgDataNum: scrape_dir = 0
+14:02:28   GetCfgDataNum: scrape_cy_time = 0.5
+14:02:28 T_ROB1:pSetupEQSig:ARC1_EQUIP_T_ROB1
+14:02:28   GetCfgDataStr: use_arc_equip_prop = SimWeld_T_ROB1
+14:02:28   GetCfgDataStr: use_arc_equip_io_di = SimWeld_T_ROB1
+14:02:28   GetCfgDataStr: use_arc_equip_io_do = SimWeld_T_ROB1
+14:02:28   GetCfgDataStr: use_arc_equip_io_ao = SimWeld_T_ROB1
+14:02:28   GetCfgDataStr: use_arc_equip_io_ai = SimWeld_T_ROB1
+14:02:28   GetCfgDataStr: use_arc_equip_io_go = SimWeld_T_ROB1
+14:02:28 T_ROB1:pConfEqProp:-->Logging Equipment Properties
+14:02:28   GetCfgDataBool: precond_on = FALSE
+14:02:28   GetCfgDataNum: arc_preset = 0.05
+14:02:29   GetCfgDataNum: schedport_type = 0
+14:02:29   GetCfgDataBool: fill_on = FALSE
+14:02:29   GetCfgDataBool: burnback_on = FALSE
+14:02:29   GetCfgDataBool: burnb_volt_on = FALSE
+14:02:29   GetCfgDataBool: rollback_on = FALSE
+14:02:29   GetCfgDataBool: rollb_wiref_on = FALSE
+14:02:29   GetCfgDataBool: ignition_on = FALSE
+14:02:29   GetCfgDataBool: heat_on = FALSE
+14:02:29   GetCfgDataBool: heat_as_time = FALSE
+14:02:29   GetCfgDataBool: override_on = TRUE
+14:02:29   GetCfgDataNum: ign_timeout = 0.9
+14:02:29   GetCfgDataNum: arc_ok_delay = 0.2
+14:02:29   GetCfgDataBool: autoinhib_on = TRUE
+14:02:29   GetCfgDataBool: Welder_ROB = TRUE
+14:02:29   GetCfgDataNum: weld_off_timeout = 10
+14:02:29   GetCfgDataNum: FeedDistTime = 0.33
+14:02:29   GetCfgDataBool: welder_ready_superv = FALSE
+14:02:29 T_ROB1:pConfEqIO_DI:-->Logging DI Signals
+14:02:29   GetCfgDataStr: StopProc = siR1StopProc
+14:02:29   GetCfgDataStr: ArcEst = siR1ArcEst
+14:02:29   GetCfgDataStr: ArcEstLabel = MAJOR
+14:02:29   GetCfgDataStr: WeldOk = 
+14:02:29   GetCfgDataStr: WelderReady = 
+14:02:29   GetCfgDataStr: WaterOk = siR1WaterOk
+14:02:29   GetCfgDataStr: WaterOkLabel = MAJOR
+14:02:29   GetCfgDataStr: WirefeedOk = 
+14:02:29   GetCfgDataStr: GasOk = siR1GasOk
+14:02:29   GetCfgDataStr: GasOkLabel = MAJOR
+14:02:29   GetCfgDataStr: GunOk = 
+14:02:29   GetCfgDataStr: WirestickErr = 
+14:02:29   GetCfgDataStr: ManFeedInput = 
+14:02:29   GetCfgDataStr: WeldInhib = 
+14:02:29   GetCfgDataStr: WeaveInhib = 
+14:02:29   GetCfgDataStr: TrackInhib = 
+14:02:29   GetCfgDataStr: SupervInhib = 
+14:02:29   GetCfgDataStr: VoltageOk = 
+14:02:29   GetCfgDataStr: CurrentOk = 
+14:02:29   GetCfgDataStr: USERIO1 = 
+14:02:29   GetCfgDataStr: USERIO2 = 
+14:02:29   GetCfgDataStr: USERIO3 = 
+14:02:29   GetCfgDataStr: USERIO4 = 
+14:02:29   GetCfgDataStr: USERIO5 = 
+14:02:29 T_ROB1:pConfEqIO_DO:-->Logging DO Signals
+14:02:29   GetCfgDataStr: GasOn = soR1GasOn
+14:02:29   GetCfgDataStr: WeldOn = soR1WeldOn
+14:02:29   GetCfgDataStr: FeedOn = soR1FeedOn
+14:02:29   GetCfgDataStr: AWError = 
+14:02:29   GetCfgDataStr: FeedOnBwd = 
+14:02:29   GetCfgDataStr: SchedStrobe = 
+14:02:29   GetCfgDataStr: ProcessStopped = 
+14:02:29   GetCfgDataStr: SupervArc = 
+14:02:29   GetCfgDataStr: SupervVolt = 
+14:02:29   GetCfgDataStr: SupervCurrent = 
+14:02:29   GetCfgDataStr: SupervWater = 
+14:02:29   GetCfgDataStr: SupervGas = 
+14:02:29   GetCfgDataStr: SupervFeed = 
+14:02:29   GetCfgDataStr: SupervGun = 
+14:02:29   GetCfgDataStr: AWBlock = 
+14:02:29   GetCfgDataStr: WelderReady = 
+14:02:29   GetCfgDataStr: RobotReady = 
+14:02:29 T_ROB1:pConfEqIO_AO:-->Logging AO Signals
+14:02:29   GetCfgDataStr: VoltReference = saoR1Voltage
+14:02:29   GetCfgDataNum: Default = 0
+14:02:29   GetCfgDataStr: FeedReference = saoR1Wirefeed
+14:02:29   GetCfgDataNum: Default = 0
+14:02:29   GetCfgDataStr: CurrentReference = 
+14:02:29   GetCfgDataStr: VoltReference2 = 
+14:02:29   GetCfgDataStr: FeedReference2 = 
+14:02:29   GetCfgDataStr: ControlPort = 
+14:02:29   GetCfgDataStr: ControlPort2 = 
+14:02:29 T_ROB1:pConfEqIO_AI:-->Logging AI Signals
+14:02:29   GetCfgDataStr: VoltageMeas = 
+14:02:29   GetCfgDataStr: CurrentMeas = 
+14:02:29 T_ROB1:pConfEqIO_GO:-->Logging GO Signals
+14:02:29   GetCfgDataStr: SchedulePort = 
+14:02:29   GetCfgDataStr: ModePort = 
+14:02:29 Loaded: RELEASE:/options/arc/WeldEquip/Code/awEquipSTD.mod
+14:02:29 T_ROB1:pInitArcProc:nActWeldSys:ARC1
+14:02:29   GetCfgDataBool: ind_rob_prop_on = FALSE
+14:02:29 T_ROB1:pSetupSys:-->System Parameters
+14:02:29   GetCfgDataStr: use_arc_sys_prop = ARC1
+14:02:29   GetCfgDataStr: use_arc_err_hndl = default
+14:02:29   GetCfgDataStr: units = SI_UNITS
+14:02:29   GetCfgDataStr: use_arc_ui_masking = default
+14:02:29   GetCfgDataBool: restart_on = FALSE
+14:02:29   GetCfgDataNum: restart_dist = 0
+14:02:29   GetCfgDataNum: no_of_retries = 0
+14:02:29   GetCfgDataBool: scrape_on = FALSE
+14:02:29   GetCfgDataBool: scrape_opt_on = FALSE
+14:02:29   GetCfgDataNum: scrape_width = 5
+14:02:29   GetCfgDataNum: scrape_dir = 0
+14:02:29   GetCfgDataNum: scrape_cy_time = 0.5
+14:02:29   GetCfgDataBool: ign_mov_delay_on = FALSE
+14:02:29   GetCfgDataNum: MotionTimeout = 1
+14:02:29   GetCfgDataBool: weavesync_on = FALSE
+14:02:29   GetCfgDataNum: StopMode = 0
+14:02:29   Smooth Stop On Path
+14:02:29 T_ROB1:pSetupSysMMSync-->System Parameters
+14:02:29   GetCfgDataStr: use_arc_sys_prop = ARC1
+14:02:29   GetCfgDataNum: restart_dist = 0
+14:02:29   GetCfgDataNum: no_of_retries = 0
+14:02:29   GetCfgDataBool: scrape_on = FALSE
+14:02:29   GetCfgDataBool: scrape_opt_on = FALSE
+14:02:29   GetCfgDataNum: scrape_width = 5
+14:02:29   GetCfgDataNum: scrape_dir = 0
+14:02:29   GetCfgDataNum: scrape_cy_time = 0.5
+14:02:29 T_ROB1:pSetupEQSig:ARC1_EQUIP_T_ROB1
+14:02:29   GetCfgDataStr: use_arc_equip_prop = SimWeld_T_ROB1
+14:02:29   GetCfgDataStr: use_arc_equip_io_di = SimWeld_T_ROB1
+14:02:29   GetCfgDataStr: use_arc_equip_io_do = SimWeld_T_ROB1
+14:02:29   GetCfgDataStr: use_arc_equip_io_ao = SimWeld_T_ROB1
+14:02:29   GetCfgDataStr: use_arc_equip_io_ai = SimWeld_T_ROB1
+14:02:29   GetCfgDataStr: use_arc_equip_io_go = SimWeld_T_ROB1
+14:02:29 T_ROB1:pConfEqProp:-->Logging Equipment Properties
+14:02:29   GetCfgDataBool: precond_on = FALSE
+14:02:29   GetCfgDataNum: arc_preset = 0.05
+14:02:29   GetCfgDataNum: schedport_type = 0
+14:02:29   GetCfgDataBool: fill_on = FALSE
+14:02:29   GetCfgDataBool: burnback_on = FALSE
+14:02:29   GetCfgDataBool: burnb_volt_on = FALSE
+14:02:29   GetCfgDataBool: rollback_on = FALSE
+14:02:29   GetCfgDataBool: rollb_wiref_on = FALSE
+14:02:29   GetCfgDataBool: ignition_on = FALSE
+14:02:29   GetCfgDataBool: heat_on = FALSE
+14:02:29   GetCfgDataBool: heat_as_time = FALSE
+14:02:29   GetCfgDataBool: override_on = TRUE
+14:02:29   GetCfgDataNum: ign_timeout = 0.9
+14:02:29   GetCfgDataNum: arc_ok_delay = 0.2
+14:02:29   GetCfgDataBool: autoinhib_on = TRUE
+14:02:29   GetCfgDataBool: Welder_ROB = TRUE
+14:02:29   GetCfgDataNum: weld_off_timeout = 10
+14:02:29   GetCfgDataNum: FeedDistTime = 0.33
+14:02:29   GetCfgDataBool: welder_ready_superv = FALSE
+14:02:29 T_ROB1:pConfEqIO_DI:-->Logging DI Signals
+14:02:29   GetCfgDataStr: StopProc = siR1StopProc
+14:02:29   GetCfgDataStr: ArcEst = siR1ArcEst
+14:02:29   GetCfgDataStr: ArcEstLabel = MAJOR
+14:02:29   GetCfgDataStr: WeldOk = 
+14:02:29   GetCfgDataStr: WelderReady = 
+14:02:29   GetCfgDataStr: WaterOk = siR1WaterOk
+14:02:29   GetCfgDataStr: WaterOkLabel = MAJOR
+14:02:29   GetCfgDataStr: WirefeedOk = 
+14:02:29   GetCfgDataStr: GasOk = siR1GasOk
+14:02:29   GetCfgDataStr: GasOkLabel = MAJOR
+14:02:29   GetCfgDataStr: GunOk = 
+14:02:29   GetCfgDataStr: WirestickErr = 
+14:02:29   GetCfgDataStr: ManFeedInput = 
+14:02:29   GetCfgDataStr: WeldInhib = 
+14:02:29   GetCfgDataStr: WeaveInhib = 
+14:02:29   GetCfgDataStr: TrackInhib = 
+14:02:29   GetCfgDataStr: SupervInhib = 
+14:02:29   GetCfgDataStr: VoltageOk = 
+14:02:29   GetCfgDataStr: CurrentOk = 
+14:02:29   GetCfgDataStr: USERIO1 = 
+14:02:29   GetCfgDataStr: USERIO2 = 
+14:02:29   GetCfgDataStr: USERIO3 = 
+14:02:29   GetCfgDataStr: USERIO4 = 
+14:02:29   GetCfgDataStr: USERIO5 = 
+14:02:29 T_ROB1:pConfEqIO_DO:-->Logging DO Signals
+14:02:29   GetCfgDataStr: GasOn = soR1GasOn
+14:02:29   GetCfgDataStr: WeldOn = soR1WeldOn
+14:02:29   GetCfgDataStr: FeedOn = soR1FeedOn
+14:02:29   GetCfgDataStr: AWError = 
+14:02:29   GetCfgDataStr: FeedOnBwd = 
+14:02:29   GetCfgDataStr: SchedStrobe = 
+14:02:29   GetCfgDataStr: ProcessStopped = 
+14:02:29   GetCfgDataStr: SupervArc = 
+14:02:29   GetCfgDataStr: SupervVolt = 
+14:02:29   GetCfgDataStr: SupervCurrent = 
+14:02:29   GetCfgDataStr: SupervWater = 
+14:02:29   GetCfgDataStr: SupervGas = 
+14:02:29   GetCfgDataStr: SupervFeed = 
+14:02:29   GetCfgDataStr: SupervGun = 
+14:02:29   GetCfgDataStr: AWBlock = 
+14:02:29   GetCfgDataStr: WelderReady = 
+14:02:29   GetCfgDataStr: RobotReady = 
+14:02:29 T_ROB1:pConfEqIO_AO:-->Logging AO Signals
+14:02:29   GetCfgDataStr: VoltReference = saoR1Voltage
+14:02:29   GetCfgDataNum: Default = 0
+14:02:29   GetCfgDataStr: FeedReference = saoR1Wirefeed
+14:02:29   GetCfgDataNum: Default = 0
+14:02:29   GetCfgDataStr: CurrentReference = 
+14:02:29   GetCfgDataStr: VoltReference2 = 
+14:02:29   GetCfgDataStr: FeedReference2 = 
+14:02:29   GetCfgDataStr: ControlPort = 
+14:02:29   GetCfgDataStr: ControlPort2 = 
+14:02:29 T_ROB1:pConfEqIO_AI:-->Logging AI Signals
+14:02:29   GetCfgDataStr: VoltageMeas = 
+14:02:29   GetCfgDataStr: CurrentMeas = 
+14:02:29 T_ROB1:pConfEqIO_GO:-->Logging GO Signals
+14:02:29   GetCfgDataStr: SchedulePort = 
+14:02:29   GetCfgDataStr: ModePort = 
+14:02:29 ConfErrorHandler: ARC_ERR_HNDL default
+14:02:29   GetCfgDataBool: RepairEnabled = FALSE
+14:02:29   GetCfgDataBool: Enabled = TRUE
+14:02:29   GetCfgDataNum: DefAction = 0
+14:02:29   GetCfgDataNum: DefResumeType = 0
+14:02:29   GetCfgDataNum: MoveOutDist = 10
+14:02:29   GetCfgDataNum: PathRecSpeed = 800
+14:02:29   GetCfgDataNum: PathToolOffs = 10
+14:02:29   Result: TRUE
+14:02:29 ConfRecovMenu: ARC_RECOVERY_MENU default
+14:02:29   GetCfgDataBool: HideResumeAtErr = FALSE
+14:02:29   GetCfgDataBool: HideSkipFwd = FALSE
+14:02:29   GetCfgDataBool: HideSkipSeam = FALSE
+14:02:29   GetCfgDataBool: HideSkipPart = FALSE
+14:02:29   GetCfgDataBool: HideAbort = TRUE
+14:02:29   Result: TRUE
+14:02:29 Retries on user level(SYS_MISC):
+14:02:29   GetCfgDataNum: Value = 50
+14:02:29   Error handler configured for ARC1 = SYSTEM CHANGE =
+14:02:29 Free Program Memory: 35.4079 Mb

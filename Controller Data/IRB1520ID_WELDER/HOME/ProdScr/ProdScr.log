@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ErrorLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ErrorItems>
+    <ErrorItem>
+      <Time>2024-12-25T18:24:02</Time>
+      <Module>ProductionScreen</Module>
+      <Message>New configuration file(s) merged with warnings:
+Duplicate apps detected
+</Message>
+      <Exception />
+    </ErrorItem>
+    <ErrorItem>
+      <Time>2024-12-26T14:58:50</Time>
+      <Module>ProductionScreen</Module>
+      <Message>New configuration file(s) merged with warnings:
+Duplicate apps detected
+</Message>
+      <Exception />
+    </ErrorItem>
+  </ErrorItems>
+</ErrorLog>

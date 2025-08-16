@@ -1,0 +1,7 @@
+<?xml version = "1.0" encoding="utf-8" ?>
+<option_registry xmlns="urn:abb-robotics-registry-option">
+<entry option="arc" path="C:/Users/Hussain/AppData/Local/ABB/RobotWare/RobotWare_6.15.8029/options/arc/ArcBase"/>
+<entry option="gtpuSDK" path="C:/Users/Hussain/AppData/Local/ABB/RobotWare/RobotWare_6.15.8029/options/gtpusdk"/>
+<entry option="prdscr_gui_home" path="D:/Abb RS Project files/Arc welding trials/Virtual Controllers/IRB1520ID_WELDER/HOME/ProdScr"/>
+<entry option="Production Screen" path="C:/Users/Hussain/AppData/Local/ABB/RobotWare/RobotWare_6.15.8029/options/prodscr"/>
+</option_registry>

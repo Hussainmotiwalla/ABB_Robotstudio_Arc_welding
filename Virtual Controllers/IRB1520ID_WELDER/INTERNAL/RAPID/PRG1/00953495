@@ -1,0 +1,39 @@
+MODULE Module1
+	CONST jointtarget jpos10:=[[0.000745913,-70.4571,36.0248,-0.00207969,98.8477,0.00158004],[9E+9,9E+9,9E+9,9E+9,9E+9,9E+9]];
+	CONST robtarget p10:=[[605.15,581.64,639.23],[0.305806,-0.0179227,0.951691,0.0211049],[0,-1,0,0],[9E+9,9E+9,9E+9,9E+9,9E+9,9E+9]];
+	CONST robtarget p20:=[[537.08,847.96,291.48],[0.491951,-0.0999059,0.646943,-0.573992],[0,-1,1,0],[9E+9,9E+9,9E+9,9E+9,9E+9,9E+9]];
+	CONST robtarget p30:=[[1098.78,596.47,540.71],[0.438596,0.0147663,-0.898459,-0.0136275],[0,0,0,0],[9E+9,9E+9,9E+9,9E+9,9E+9,9E+9]];
+	TASK PERS tooldata ARC_Tool:=[TRUE,[[19.6563,0.477181,363.257],[1,0,0,0]],[1,[0,0,0],[1,0,0,0],0,0,0]];
+    !***********************************************************
+    !
+    ! Module:  Module1
+    !
+    ! Description:
+    !   <Insert description here>
+    !
+    ! Author: Hussain
+    !
+    ! Version: 1.0
+    !
+    !***********************************************************
+    
+    
+    !***********************************************************
+    !
+    ! Procedure main
+    !
+    !   This is the entry point of your program
+    !
+    !***********************************************************
+    PROC main()
+        !Add your code here
+    ENDPROC
+	PROC Homing()
+		MoveAbsJ jpos10, v1000, fine, tool0;
+	ENDPROC
+	PROC TCP_Pointer()
+		MoveJ p10, v1000, fine, tool0;
+		MoveJ p30, v1000, fine, tool0;
+		MoveJ p20, v1000, fine, tool0;
+	ENDPROC
+ENDMODULE
